@@ -1,0 +1,150 @@
+Year	Category	Position (KA)	Position (EN)	Monthly Salary (GEL)	Notes (KA)	Notes (EN)
+2012	Legislative	პარლამენტის წევრი	Member of Parliament	2865	
+მოიცავდა პრემიებსა და დანამატებს  
+
+Included bonuses and supplements  
+
+2013-2024	Legislative	პარლამენტის წევრი	Member of Parliament	4624	
+კონსოლიდირებული ფიქსირებული სარგო  
+
+Consolidated fixed salary  
+
+2025	Legislative	პარლამენტის წევრი	Member of Parliament	11680	
+კოეფიციენტური სისტემის ამოქმედება  
+
+Activation of the coefficient system  
+
+2026	Legislative	პარლამენტის წევრი	Member of Parliament	12800	
+საბაზო სარგოს ზრდის შედეგად  
+
+Result of base salary increase  
+
+2012	Executive	პრემიერ-მინისტრი	Prime Minister	4250	
+ოფიციალური ნომინალური სარგო  
+
+Official nominal salary  
+
+2013-2024	Executive	პრემიერ-მინისტრი	Prime Minister	4250	
+ფიქსირებული სარგო პრემიების გარეშე  
+
+Fixed salary without bonuses  
+
+2026	Executive	პრემიერ-მინისტრი	Prime Minister	16000	
+მაქსიმალური კოეფიციენტი 10.0  
+
+Maximum coefficient 10.0  
+
+2012	Executive	ვიცე-პრემიერი	Deputy Prime Minister	3540	
+არ ჰქონდა დამოუკიდებელი განაკვეთი  
+
+Did not have an independent salary rate  
+
+2026	Executive	ვიცე-პრემიერი	Deputy Prime Minister	13600	
+უთანაბრდება მინისტრის კოეფიციენტს  
+
+Equated to Minister coefficient  
+
+2012	Executive	საქართველოს პრეზიდენტი	President of Georgia	6900	
+ფიქსირებული სარგო  
+
+Fixed salary  
+
+2013-2025	Executive	საქართველოს პრეზიდენტი	President of Georgia	7200	
+შენარჩუნებული სარგო მოქმედი პრეზიდენტისთვის  
+
+Retained salary for the incumbent president  
+
+2026	Executive	საქართველოს პრეზიდენტი	President of Georgia	16000	
+ახალი პრეზიდენტისთვის კოეფიციენტი 10.0  
+
+Coefficient 10.0 for the new president  
+
+2012	Legislative	პარლამენტის თავმჯდომარე	Parliament Speaker	4450	
+მოიცავდა პრემიებს  
+
+Included bonuses  
+
+2013-2024	Legislative	პარლამენტის თავმჯდომარე	Parliament Speaker	6740	
+ფიქსირებული სარგო  
+
+Fixed salary  
+
+2025	Legislative	პარლამენტის თავმჯდომარე	Parliament Speaker	14600	
+კოეფიციენტური სისტემის ამოქმედება  
+
+Activation of the coefficient system  
+
+2026	Legislative	პარლამენტის თავმჯდომარე	Parliament Speaker	16000	
+მაქსიმალური კოეფიციენტი 10.0  
+
+Maximum coefficient 10.0  
+
+2013-2024	Legislative	კომიტეტის თავმჯდომარე	Committee Chair	5540	
+ფიქსირებული სარგო  
+
+Fixed salary  
+
+2025	Legislative	კომიტეტის თავმჯდომარე	Committee Chair	12556	
+კოეფიციენტური სისტემის ამოქმედება  
+
+Activation of the coefficient system  
+
+2026	Legislative	კომიტეტის თავმჯდომარე	Committee Chair	13760	
+საბაზო სარგოს ზრდით  
+
+With base salary increase  
+
+2012	Executive	მინისტრი	Minister	10000	
+საშუალო ანაზღაურება პრემიების ხარჯზე  
+
+Average compensation due to bonuses  
+
+2013	Executive	მინისტრი	Minister	7835	
+ფიქსირებული დანამატის დაწესება  
+
+Establishment of fixed supplement  
+
+2014-2024	Executive	მინისტრი	Minister	6300	
+პრემიების გაუქმების შემდეგ  
+
+After cancellation of bonuses
+
+2026	Executive	მინისტრი	Minister	13600	
+კოეფიციენტი 8.5
+
+Coefficient 8.5
+
+2012-2020	Local Government	რეგიონული მერი / გამგებელი	Regional Mayor / Gamgebeli	1800	
+დაბალი ანაზღაურება კერძო სექტორთან შედარებით
+
+Low salary compared to private sector
+
+2021-2024	Local Government	რეგიონული მერი	Regional Mayor	4500	
+წინასაარჩევნო მატება
+
+Pre-election increase
+
+2025-2026	Local Government	თბილისის მერი	Mayor of Tbilisi	10620	
+დედაქალაქის სპეციფიკური კოეფიციენტი
+
+Capital-specific coefficient
+
+2025-2026	Local Government	თბილისის გამგებელი	Tbilisi District Head (Gamgebeli)	8000	
+მაღალი ადგილობრივი ანაზღაურება
+
+High local compensation
+
+2012-2017	Policy	პრემია-დანამატები	Bonuses and Supplements	N/A	
+დაურეგულირებელი სისტემა მაღალი რისკებით
+
+Unregulated system with high risks
+
+2018-2023	Policy	პრემია-დანამატები	Bonuses and Supplements	0	
+მკაცრი აკრძალვა პოლიტიკური პირებისთვის
+
+Strict ban for political officials
+
+2024-2026	Policy	პრემია-დანამატები	Bonuses and Supplements	Variable	
+აღდგა მოადგილეებისა და ადგილობრივი პირებისთვის
+
+Restored for deputies and local officials

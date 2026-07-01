@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "title": "Georgia Economic Data Dashboard (2012-2026)",
+    "description": "Comprehensive economic analysis of consumer prices, inflation indices, and real GDP growth in Georgia."
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "inflation": "Inflation Analysis",
+    "goods": "Consumer Goods",
+    "settings": "Settings"
+  },
+  "dashboard": {
+    "title": "Georgia Economic Data Dashboard",
+    "subtitle": "Consumer Goods Prices and Macroeconomic Inflation Trends (2012-2026)",
+    "lastUpdated": "Last updated: Year 2026",
+    "yearRange": "Year Range Filter",
+    "allGoods": "All Commodities",
+    "goodsPrices": "Consumer Goods Prices",
+    "macroInflation": "Macroeconomic Inflation & GDP",
+    "correlationAnalysis": "Price Correlation Analysis",
+    "correlationText": "This section displays the relationship between specific consumer goods price movements and broad macroeconomic inflation indicators. The Pearson Correlation Coefficient reflects the strength of this relationship.",
+    "themeLight": "Light Theme",
+    "themeDark": "Dark Theme",
+    "currency": "₾"
+  },
+  "metrics": {
+    "avgInflation": "Average Headline Inflation",
+    "maxInflation": "Peak Inflation Rate",
+    "avgGoodsChange": "Avg Goods Price Change",
+    "gdpGrowth": "Avg Real GDP Growth",
+    "currentValue": "Latest Price (2026)",
+    "percentageChange": "Total Change (2012-2026)",
+    "highestPriceYear": "Peak Price",
+    "lowestPriceYear": "Minimum Price",
+    "cagrLabel": "Compound Annual Growth Rate (CAGR)"
+  },
+  "goods": {
+    "eggs": "Eggs (10 pcs)",
+    "bread": "Bread (Standard)",
+    "fuel": "Fuel (Regular, 1L)",
+    "milk": "Milk (1 Liter)",
+    "meat": "Beef (1 kg)",
+    "eggsDesc": "Chicken eggs, Category I, pack of 10",
+    "breadDesc": "Factory produced white bread, 500 grams",
+    "fuelDesc": "Average retail fuel station regular grade price",
+    "milkDesc": "Pasteurized cow milk, 3.2% fat content",
+    "meatDesc": "Fresh boneless beef meat, locally sourced"
+  },
+  "charts": {
+    "priceOverTime": "Consumer Goods Prices Over Time (in GEL)",
+    "inflationOverTime": "Inflation Subgroups & GDP Growth Rate (%)",
+    "correlationChart": "Commodity Price vs. Inflation Index Comparison",
+    "year": "Year",
+    "priceGel": "Price (₾)",
+    "ratePercent": "Rate (%)",
+    "value": "Value"
+  },
+  "inflation": {
+    "headlineInflation": "Headline Inflation (CPI)",
+    "foodInflation": "Food Inflation Index",
+    "energyInflation": "Utilities & Energy Inflation",
+    "gdpGrowthRate": "Real GDP Growth Rate",
+    "headlineDesc": "General Consumer Price Index (annual percentage change)",
+    "foodDesc": "Food & non-alcoholic beverages consumer price index annual rate",
+    "energyDesc": "Water, electricity, gas, and fuels price index annual change",
+    "gdpDesc": "Annual percentage growth rate of real Gross Domestic Product"
+  }
+}
